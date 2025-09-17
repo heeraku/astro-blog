@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { getBlogs } from '../libs/microcms';
+import '@/styles/global.css';
 
 //MicroCMSの呼び出し
 // const response = await getBlogs({fields: ["id", "title"]});
@@ -8,7 +9,7 @@ const response = await getBlogs();
 ---
 
 <Layout title="Astro Blog">
-	<main>
+	<main class="mx-auto p-4 max-w-prose bg-pink-300 shadow-md rounded-md">
 	<h1>Astro Blog</h1>
 	<ul>
 		<li>
@@ -34,14 +35,14 @@ const response = await getBlogs();
     margin-top: 70px;
   }
 
-  main {
+  /* main {
     margin: auto;
     padding: 1em;
     max-width: 60ch;
     background-color: #dbdbdb;
     box-shadow: 0 7px 7px rgba(0, 0, 0, 0.2);
     border-radius: 5px;
-  }
+  } */
 
   h1 {
     font-size: 2.5em;
